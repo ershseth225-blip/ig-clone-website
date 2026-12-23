@@ -5,6 +5,10 @@
   <img src="images/insta-banner.png" alt="Instagram Clone Website Banner" width="100%">
 </p>
 
+<p align="center">
+  <img src="images/insta-banner1.png" alt="Instagram Clone Website Banner" width="100%">
+</p>
+
 
 
 ## A Social Media Web Application Inspired by Instagram
