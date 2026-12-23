@@ -1,6 +1,6 @@
 /**
- * @author Faiyaz Shaikh <www.shtakkar@gmail.com>
- * GitHub repo: https://github.com/yTakkar/React-Instagram-Clone-2.0
+ * @author Hitesh Sai koul <hiteshkoul225@gmail.com>
+ * GitHub repo: https://github.com/ershseth225-blip/ig-clone-website
  */
 
 // FOR LOGGEDIN USER

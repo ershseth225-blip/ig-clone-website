@@ -7,9 +7,9 @@ describe('ModalItemInfo Component', () => {
     const tree = create(
       <ModalItemInfo
         info={{
-          username: 'takkar',
-          firstname: 'faiyaz',
-          surname: 'shaikh',
+          username: 'hitesh',
+          firstname: 'Hitesh Sai',
+          surname: 'Koul',
         }}
       />
     ).toJSON()

@@ -1,6 +1,8 @@
+
 /**
- * @author Faiyaz Shaikh <www.shtakkar@gmail.com>
- * GitHub repo: https://github.com/yTakkar/React-Instagram-Clone-2.0
+ * @author Hitesh Sai Koul
+ * GitHub: https://github.com/ershseth225-blip
+ * Customized by Hitesh Sai Koul
  */
 
 import * as fn from '../utils/utils'

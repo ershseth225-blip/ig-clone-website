@@ -5,15 +5,16 @@ import SocialInputs from '../social-inputs'
 describe('Social-Inputs Component', () => {
   const props = {
     inputs: {
-      instagram: 'https://www.instagram.com/_faiyaz_shaikh',
-      github: 'https://github.com/yTakkar/',
-      twitter: 'https://twitter.com/shtakkar',
-      facebook: 'https://www.facebook.com/profile.php?id=100009110960262',
+      instagram: 'https://www.instagram.com/hitesh.ofc/',
+      github: 'https://github.com/ershseth225-blip',
+      twitter: '',
+      facebook: '',
       website: '',
       phone: '',
     },
     change: jest.fn(),
-  }
+  };
+
 
   it('should match snapshot', () => {
     const tree = create(<SocialInputs {...props} />).toJSON()

@@ -1,6 +1,12 @@
 {
   "compilerOptions": {
     "experimentalDecorators": true,
-    "allowJs": true
-  }
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true
+  },
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
 }
