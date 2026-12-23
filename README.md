@@ -1,6 +1,12 @@
 # ig-clone-website
 # 📸 Instagram Clone Website
 
+<p align="center">
+  <img src="images/instagram-banner.png" alt="Instagram Clone Website Banner" width="100%">
+</p>
+
+
+
 ## A Social Media Web Application Inspired by Instagram
 
 Welcome to **ig-clone-website**, a web development project inspired by Instagram, one of the most popular social media platforms for sharing photos, videos, and connecting with people around the world.
