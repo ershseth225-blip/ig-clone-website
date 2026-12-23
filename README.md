@@ -2,7 +2,7 @@
 # 📸 Instagram Clone Website
 
 <p align="center">
-  <img src="images/instagram-banner.png" alt="Instagram Clone Website Banner" width="100%">
+  <img src="images/insta-banner.png" alt="Instagram Clone Website Banner" width="100%">
 </p>
 
 
